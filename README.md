@@ -1,12 +1,12 @@
 # desk2app + Nuxt example
 
-Send iPhone push notifications that open the right page, and ask for Face ID approval, from Nuxt server routes.
+Send iPhone and Android push notifications that open the right page, and ask for Face ID approval, from Nuxt server routes.
 
-[desk2app](https://desk2app.com) opens your web app full screen on iPhone and delivers push notifications that deep-link into it. No native app, no APNs certificates, no App Store review for your app.
+[desk2app](https://desk2app.com) opens your web app full screen on iPhone and Android and delivers push notifications that deep-link into it. No native app, no APNs certificates, no App Store review for your app.
 
 Full guide: **[Send iPhone push notifications with Nuxt](https://desk2app.com/docs/send-with-nuxt)**
 
-**Before you start:** create a free account at [desk2app.com](https://desk2app.com/signup), add your app's https URL as a portal, verify the domain and create a server key. Install [desk2app](https://apps.apple.com/app/desk2app/id6843775882) on your iPhone.
+**Before you start:** create a free account at [desk2app.com](https://desk2app.com/signup), add your app's https URL as a portal, verify the domain and create a server key. Install desk2app on your phone ([iPhone](https://apps.apple.com/app/desk2app/id6843775882) or [Android](https://play.google.com/store/apps/details?id=com.desk2app.app)).
 
 ## Run it
 
@@ -28,7 +28,7 @@ Open http://localhost:3000 and click **Connect my phone**, then **Send test noti
 
 | Endpoint | What it does |
 |---|---|
-| `POST /api/desk2app/pair` | One-time link and code so the logged-in user can connect their iPhone |
+| `POST /api/desk2app/pair` | One-time link and code so the logged-in user can connect their phone |
 | `POST /api/orders` | Sends a push that opens `/orders/<id>` on your domain |
 | `POST /api/quotes/send` | Asks for approval: Approve or Reject with Face ID on the phone |
 | `POST /api/desk2app/webhook` | Receives the decision and verifies the `desk2app-signature` header |
